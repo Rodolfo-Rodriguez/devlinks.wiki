@@ -2,8 +2,9 @@
 
 ## Tutorilas
 
-[Miguel Grinberg Blog](https://blog.miguelgrinberg.com)<br>
-[Discover Flask](https://github.com/realpython/discover-flask) (Video)
+[Miguel Grinberg Blog](https://blog.miguelgrinberg.com)
+
+[Discover Flask](https://github.com/realpython/discover-flask) (Youtube Video)
 
 ## Useful Modules
 
