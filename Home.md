@@ -2,4 +2,4 @@
 
 ## Tutorilas
 
-[Miguel Grinberg](https://blog.miguelgrinberg.com)
+[Miguel Grinberg Blog](https://blog.miguelgrinberg.com)
